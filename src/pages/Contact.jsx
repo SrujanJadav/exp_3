@@ -1,0 +1,1 @@
+export default ()=> <h1 style={{padding:20}}>Contact Page</h1>
